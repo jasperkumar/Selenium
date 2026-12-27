@@ -1,6 +1,7 @@
 package Session6;
 
 //eg program
+//testing1
 public class Bank {  
 private float amount;   
   
